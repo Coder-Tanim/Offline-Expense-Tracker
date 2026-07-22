@@ -1,0 +1,90 @@
+name: receipt_lens
+description: Offline Receipt Scanner & Expense Tracker with On-Device OCR
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  flutter_riverpod: ^2.4.9
+  riverpod_annotation: ^2.3.3
+
+  # Routing
+  go_router: ^13.0.0
+
+  # Data Models
+  freezed_annotation: ^2.4.1
+  json_annotation: ^4.8.1
+
+  # Local Database
+  sqflite: ^2.3.0
+  path: ^1.8.3
+  path_provider: ^2.1.1
+
+  # Camera & Image Handling
+  camera: ^0.10.5
+  image_picker: ^1.0.4
+  image_cropper: ^5.0.1
+  cached_network_image: ^3.3.1
+
+  # ML Kit for On-Device OCR
+  google_mlkit_text_recognition: ^0.11.0
+
+  # Charts
+  fl_chart: ^0.66.0
+
+  # PDF Generation
+  pdf: ^3.10.7
+  printing: ^5.11.1
+
+  # Sharing & Export
+  share_plus: ^7.2.1
+  csv: ^5.1.1
+  excel: ^4.0.2
+
+  # UI Components
+  phosphor_flutter: ^2.0.1
+  shimmer: ^3.0.0
+  flutter_slidable: ^3.0.1
+
+  # Utilities
+  uuid: ^4.2.2
+  intl: ^0.18.1
+  equatable: ^2.0.5
+  collection: ^1.18.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  
+  # Code Generation
+  build_runner: ^2.4.8
+  freezed: ^2.4.6
+  json_serializable: ^6.7.1
+  riverpod_generator: ^2.3.9
+  mockito: ^5.4.4
+  custom_lint: ^0.5.7
+  riverpod_lint: ^2.3.7
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-Regular.ttf
+        - asset: assets/fonts/Inter-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Inter-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Inter-Bold.ttf
+          weight: 700
